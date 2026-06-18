@@ -19,7 +19,7 @@ A Gradio-based inference app for real-time wildfire detection from images, servi
 
 ## What it does
 
-Upload an image and the app classifies it as containing fire or not, using a trained CNN model. This app serves the production-ready model from the broader wildfire detection research project — see [wildfire-robustness-mhcnnfd](https://github.com/0Jayesh/wildfire-robustness-mhcnnfd) for the full research, training pipeline, and robustness evaluation behind this model.
+Upload an image and the app classifies it as containing fire or not, using a trained CNN model. This app serves the production-ready model from the broader wildfire detection research project - see [wildfire-robustness-mhcnnfd](https://github.com/0Jayesh/wildfire-robustness-mhcnnfd) for the full research, training pipeline, and robustness evaluation behind this model.
 
 ## Model
 
@@ -27,8 +27,8 @@ The deployed model is an enhanced MHCNNFD (Multi-Head CNN for Fire Detection) ar
 
 ## Tech Stack
 
-- **TensorFlow / Keras** — model training and inference
-- **Gradio** — interactive web interface
+- **TensorFlow / Keras** - model training and inference
+- **Gradio** - interactive web interface
 - **Python 3.13**
 
 ## Run Locally
@@ -42,7 +42,7 @@ python app.py
 
 ## Related
 
-- **Research & Training Pipeline:** [wildfire-robustness-mhcnnfd](https://github.com/0Jayesh/wildfire-robustness-mhcnnfd) — M.Tech dissertation, accepted at FICTA 2026 (Springer SIST, Scopus indexed)
+- **Research & Training Pipeline:** [wildfire-robustness-mhcnnfd](https://github.com/0Jayesh/wildfire-robustness-mhcnnfd) - M.Tech dissertation, accepted at FICTA 2026 (Springer SIST, Scopus indexed)
 
 ## Author
 
